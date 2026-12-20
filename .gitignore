@@ -1,0 +1,4 @@
+__pycache__/
+shop.db
+shop.db-*
+runs/
