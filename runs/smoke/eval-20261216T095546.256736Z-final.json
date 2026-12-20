@@ -1,0 +1,42 @@
+{
+  "variant": "final",
+  "model": "gemma-4-12b",
+  "repeat": 1,
+  "jobs": 2,
+  "passed": 3,
+  "total": 3,
+  "success_rate": 1.0,
+  "total_tokens": 9069,
+  "mean_tokens": 3023,
+  "mean_seconds": 26.12268309333255,
+  "wall_seconds": 52.23305235500084,
+  "cases": [
+    {
+      "case": "D03",
+      "group": "поиск",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 2021,
+      "seconds": 21.848379197999748
+    },
+    {
+      "case": "I01",
+      "group": "интерфейс",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 5143,
+      "seconds": 30.369422829999166
+    },
+    {
+      "case": "R06",
+      "group": "возвраты",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 1905,
+      "seconds": 26.150247251998735
+    }
+  ]
+}

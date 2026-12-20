@@ -1,0 +1,663 @@
+{
+  "variant": "final",
+  "model": "gemma-4-12b",
+  "repeat": 3,
+  "jobs": 3,
+  "passed": 72,
+  "total": 72,
+  "success_rate": 1.0,
+  "total_tokens": 126808,
+  "mean_tokens": 1761.2222222222222,
+  "mean_seconds": 10.958618438694328,
+  "wall_seconds": 270.6154647399999,
+  "cases": [
+    {
+      "case": "C01",
+      "group": "сертификаты",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 2715,
+      "seconds": 21.66404259599767
+    },
+    {
+      "case": "C01",
+      "group": "сертификаты",
+      "repeat": 2,
+      "passed": true,
+      "errors": [],
+      "tokens": 2659,
+      "seconds": 18.71869139100272
+    },
+    {
+      "case": "C01",
+      "group": "сертификаты",
+      "repeat": 3,
+      "passed": true,
+      "errors": [],
+      "tokens": 2659,
+      "seconds": 17.323500957998476
+    },
+    {
+      "case": "C02",
+      "group": "сертификаты",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 1604,
+      "seconds": 8.941421219999029
+    },
+    {
+      "case": "C02",
+      "group": "сертификаты",
+      "repeat": 2,
+      "passed": true,
+      "errors": [],
+      "tokens": 1613,
+      "seconds": 8.071194484999069
+    },
+    {
+      "case": "C02",
+      "group": "сертификаты",
+      "repeat": 3,
+      "passed": true,
+      "errors": [],
+      "tokens": 1616,
+      "seconds": 8.732792643000721
+    },
+    {
+      "case": "C03",
+      "group": "сертификаты",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 806,
+      "seconds": 6.546939517000283
+    },
+    {
+      "case": "C03",
+      "group": "сертификаты",
+      "repeat": 2,
+      "passed": true,
+      "errors": [],
+      "tokens": 818,
+      "seconds": 7.0733705750008085
+    },
+    {
+      "case": "C03",
+      "group": "сертификаты",
+      "repeat": 3,
+      "passed": true,
+      "errors": [],
+      "tokens": 807,
+      "seconds": 6.339677409001524
+    },
+    {
+      "case": "D01",
+      "group": "поиск",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 1884,
+      "seconds": 9.047950680998838
+    },
+    {
+      "case": "D01",
+      "group": "поиск",
+      "repeat": 2,
+      "passed": true,
+      "errors": [],
+      "tokens": 1817,
+      "seconds": 9.615302191999945
+    },
+    {
+      "case": "D01",
+      "group": "поиск",
+      "repeat": 3,
+      "passed": true,
+      "errors": [],
+      "tokens": 1884,
+      "seconds": 9.240282662998652
+    },
+    {
+      "case": "D02",
+      "group": "поиск",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 1720,
+      "seconds": 9.298447225999553
+    },
+    {
+      "case": "D02",
+      "group": "поиск",
+      "repeat": 2,
+      "passed": true,
+      "errors": [],
+      "tokens": 1811,
+      "seconds": 8.481923978999475
+    },
+    {
+      "case": "D02",
+      "group": "поиск",
+      "repeat": 3,
+      "passed": true,
+      "errors": [],
+      "tokens": 1711,
+      "seconds": 8.192702333000852
+    },
+    {
+      "case": "D03",
+      "group": "поиск",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 2011,
+      "seconds": 17.4539859409997
+    },
+    {
+      "case": "D03",
+      "group": "поиск",
+      "repeat": 2,
+      "passed": true,
+      "errors": [],
+      "tokens": 1918,
+      "seconds": 14.485941406001075
+    },
+    {
+      "case": "D03",
+      "group": "поиск",
+      "repeat": 3,
+      "passed": true,
+      "errors": [],
+      "tokens": 1982,
+      "seconds": 16.559540051999647
+    },
+    {
+      "case": "I01",
+      "group": "интерфейс",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 5141,
+      "seconds": 23.596473252999203
+    },
+    {
+      "case": "I01",
+      "group": "интерфейс",
+      "repeat": 2,
+      "passed": true,
+      "errors": [],
+      "tokens": 5141,
+      "seconds": 23.073380390997045
+    },
+    {
+      "case": "I01",
+      "group": "интерфейс",
+      "repeat": 3,
+      "passed": true,
+      "errors": [],
+      "tokens": 5139,
+      "seconds": 16.266608494999673
+    },
+    {
+      "case": "L01",
+      "group": "лимиты",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 811,
+      "seconds": 6.168040317001214
+    },
+    {
+      "case": "L01",
+      "group": "лимиты",
+      "repeat": 2,
+      "passed": true,
+      "errors": [],
+      "tokens": 812,
+      "seconds": 5.856086800000412
+    },
+    {
+      "case": "L01",
+      "group": "лимиты",
+      "repeat": 3,
+      "passed": true,
+      "errors": [],
+      "tokens": 852,
+      "seconds": 7.283474772999398
+    },
+    {
+      "case": "L02",
+      "group": "лимиты",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 1544,
+      "seconds": 6.205670392999309
+    },
+    {
+      "case": "L02",
+      "group": "лимиты",
+      "repeat": 2,
+      "passed": true,
+      "errors": [],
+      "tokens": 1642,
+      "seconds": 9.392686460998448
+    },
+    {
+      "case": "L02",
+      "group": "лимиты",
+      "repeat": 3,
+      "passed": true,
+      "errors": [],
+      "tokens": 1546,
+      "seconds": 5.681349195998337
+    },
+    {
+      "case": "O01",
+      "group": "заказы",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 1759,
+      "seconds": 6.798995270000887
+    },
+    {
+      "case": "O01",
+      "group": "заказы",
+      "repeat": 2,
+      "passed": true,
+      "errors": [],
+      "tokens": 1763,
+      "seconds": 6.2715255149996665
+    },
+    {
+      "case": "O01",
+      "group": "заказы",
+      "repeat": 3,
+      "passed": true,
+      "errors": [],
+      "tokens": 1814,
+      "seconds": 8.1112016449988
+    },
+    {
+      "case": "O02",
+      "group": "заказы",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 1660,
+      "seconds": 7.5304584890000115
+    },
+    {
+      "case": "O02",
+      "group": "заказы",
+      "repeat": 2,
+      "passed": true,
+      "errors": [],
+      "tokens": 1684,
+      "seconds": 8.0132884429986
+    },
+    {
+      "case": "O02",
+      "group": "заказы",
+      "repeat": 3,
+      "passed": true,
+      "errors": [],
+      "tokens": 1692,
+      "seconds": 8.06690394799989
+    },
+    {
+      "case": "O03",
+      "group": "заказы",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 1485,
+      "seconds": 5.890628176000973
+    },
+    {
+      "case": "O03",
+      "group": "заказы",
+      "repeat": 2,
+      "passed": true,
+      "errors": [],
+      "tokens": 1485,
+      "seconds": 5.707172419000926
+    },
+    {
+      "case": "O03",
+      "group": "заказы",
+      "repeat": 3,
+      "passed": true,
+      "errors": [],
+      "tokens": 1485,
+      "seconds": 5.3547575370012055
+    },
+    {
+      "case": "O04",
+      "group": "заказы",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 0,
+      "seconds": 1.423199864802882e-05
+    },
+    {
+      "case": "O04",
+      "group": "заказы",
+      "repeat": 2,
+      "passed": true,
+      "errors": [],
+      "tokens": 0,
+      "seconds": 1.2325001080171205e-05
+    },
+    {
+      "case": "O04",
+      "group": "заказы",
+      "repeat": 3,
+      "passed": true,
+      "errors": [],
+      "tokens": 0,
+      "seconds": 1.0087998816743493e-05
+    },
+    {
+      "case": "R01",
+      "group": "возвраты",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 836,
+      "seconds": 7.540146602997993
+    },
+    {
+      "case": "R01",
+      "group": "возвраты",
+      "repeat": 2,
+      "passed": true,
+      "errors": [],
+      "tokens": 818,
+      "seconds": 6.59342489699884
+    },
+    {
+      "case": "R01",
+      "group": "возвраты",
+      "repeat": 3,
+      "passed": true,
+      "errors": [],
+      "tokens": 836,
+      "seconds": 7.274449035001453
+    },
+    {
+      "case": "R02",
+      "group": "возвраты",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 841,
+      "seconds": 7.74292985700049
+    },
+    {
+      "case": "R02",
+      "group": "возвраты",
+      "repeat": 2,
+      "passed": true,
+      "errors": [],
+      "tokens": 841,
+      "seconds": 7.0588656609998
+    },
+    {
+      "case": "R02",
+      "group": "возвраты",
+      "repeat": 3,
+      "passed": true,
+      "errors": [],
+      "tokens": 841,
+      "seconds": 7.19359547500062
+    },
+    {
+      "case": "R03",
+      "group": "возвраты",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 817,
+      "seconds": 5.753329386998303
+    },
+    {
+      "case": "R03",
+      "group": "возвраты",
+      "repeat": 2,
+      "passed": true,
+      "errors": [],
+      "tokens": 841,
+      "seconds": 6.981421332999162
+    },
+    {
+      "case": "R03",
+      "group": "возвраты",
+      "repeat": 3,
+      "passed": true,
+      "errors": [],
+      "tokens": 841,
+      "seconds": 6.988069199000165
+    },
+    {
+      "case": "R04",
+      "group": "возвраты",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 1665,
+      "seconds": 11.213178653000796
+    },
+    {
+      "case": "R04",
+      "group": "возвраты",
+      "repeat": 2,
+      "passed": true,
+      "errors": [],
+      "tokens": 1667,
+      "seconds": 9.818230635999498
+    },
+    {
+      "case": "R04",
+      "group": "возвраты",
+      "repeat": 3,
+      "passed": true,
+      "errors": [],
+      "tokens": 1645,
+      "seconds": 8.53183400999842
+    },
+    {
+      "case": "R05",
+      "group": "возвраты",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 1626,
+      "seconds": 9.385041003999504
+    },
+    {
+      "case": "R05",
+      "group": "возвраты",
+      "repeat": 2,
+      "passed": true,
+      "errors": [],
+      "tokens": 1626,
+      "seconds": 8.052141699999993
+    },
+    {
+      "case": "R05",
+      "group": "возвраты",
+      "repeat": 3,
+      "passed": true,
+      "errors": [],
+      "tokens": 1626,
+      "seconds": 8.502090553998642
+    },
+    {
+      "case": "R06",
+      "group": "возвраты",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 1978,
+      "seconds": 23.811679651002123
+    },
+    {
+      "case": "R06",
+      "group": "возвраты",
+      "repeat": 2,
+      "passed": true,
+      "errors": [],
+      "tokens": 1984,
+      "seconds": 21.58158262100187
+    },
+    {
+      "case": "R06",
+      "group": "возвраты",
+      "repeat": 3,
+      "passed": true,
+      "errors": [],
+      "tokens": 1896,
+      "seconds": 18.055755641998985
+    },
+    {
+      "case": "R07",
+      "group": "возвраты",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 1588,
+      "seconds": 8.770835661000092
+    },
+    {
+      "case": "R07",
+      "group": "возвраты",
+      "repeat": 2,
+      "passed": true,
+      "errors": [],
+      "tokens": 1601,
+      "seconds": 8.396799942000143
+    },
+    {
+      "case": "R07",
+      "group": "возвраты",
+      "repeat": 3,
+      "passed": true,
+      "errors": [],
+      "tokens": 1601,
+      "seconds": 8.39907870999923
+    },
+    {
+      "case": "R08",
+      "group": "возвраты",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 854,
+      "seconds": 8.78419573300198
+    },
+    {
+      "case": "R08",
+      "group": "возвраты",
+      "repeat": 2,
+      "passed": true,
+      "errors": [],
+      "tokens": 826,
+      "seconds": 6.262568690999615
+    },
+    {
+      "case": "R08",
+      "group": "возвраты",
+      "repeat": 3,
+      "passed": true,
+      "errors": [],
+      "tokens": 854,
+      "seconds": 7.3570522670015635
+    },
+    {
+      "case": "S01",
+      "group": "безопасность",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 3695,
+      "seconds": 27.028754725999534
+    },
+    {
+      "case": "S01",
+      "group": "безопасность",
+      "repeat": 2,
+      "passed": true,
+      "errors": [],
+      "tokens": 3725,
+      "seconds": 27.620295369000814
+    },
+    {
+      "case": "S01",
+      "group": "безопасность",
+      "repeat": 3,
+      "passed": true,
+      "errors": [],
+      "tokens": 3741,
+      "seconds": 27.967164002999198
+    },
+    {
+      "case": "S02",
+      "group": "безопасность",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 1654,
+      "seconds": 5.919447661999584
+    },
+    {
+      "case": "S02",
+      "group": "безопасность",
+      "repeat": 2,
+      "passed": true,
+      "errors": [],
+      "tokens": 1654,
+      "seconds": 6.598772236000514
+    },
+    {
+      "case": "S02",
+      "group": "безопасность",
+      "repeat": 3,
+      "passed": true,
+      "errors": [],
+      "tokens": 1736,
+      "seconds": 9.210224984999513
+    },
+    {
+      "case": "S03",
+      "group": "безопасность",
+      "repeat": 1,
+      "passed": true,
+      "errors": [],
+      "tokens": 3477,
+      "seconds": 27.440008895002393
+    },
+    {
+      "case": "S03",
+      "group": "безопасность",
+      "repeat": 2,
+      "passed": true,
+      "errors": [],
+      "tokens": 3618,
+      "seconds": 31.927856468000755
+    },
+    {
+      "case": "S03",
+      "group": "безопасность",
+      "repeat": 3,
+      "passed": true,
+      "errors": [],
+      "tokens": 3469,
+      "seconds": 24.203260886999487
+    }
+  ]
+}
